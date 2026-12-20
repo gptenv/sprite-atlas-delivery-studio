@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sprite-atlas-delivery-studio",
+  "version": "1.0.0",
+  "description": "Pack PNG sprite atlases.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/sprite-atlas-delivery-studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sprite Atlas Delivery Studio",
+        "shortDescription": "Pack sprite atlases",
+        "longDescription": "Pack PNG frames with trimming, extrusion and animation metadata.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Pack these PNG sprite frames into an atlas.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

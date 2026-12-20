@@ -1,0 +1,49 @@
+{
+  "schema": "gptenv-media-capsule-v1",
+  "title": "Sprite Atlas Delivery Studio sample",
+  "createdAt": "2026-12-20T19:46:57.084Z",
+  "carrier": "pngspeak",
+  "files": [
+    {
+      "path": "animation.json",
+      "bytes": 214,
+      "sha256": "5f8e9e7b9df702e0ccf92084ebb6476ef6f070465953cf8e6ab82342f7a6e02a"
+    },
+    {
+      "path": "atlas.json",
+      "bytes": 1516,
+      "sha256": "22be1d3c636ff24947ba6e70cb2df7e643d2385b916e7391080cdee0e1cfaedc"
+    },
+    {
+      "path": "atlas.png",
+      "bytes": 412,
+      "sha256": "004a3f949cc1ffba3532d8a0f64fd1fd16e24178039fe2b57d698c59702024db"
+    },
+    {
+      "path": "pulse_00.png",
+      "bytes": 163,
+      "sha256": "262c7e4ee48d684e9c7644ba37e4f1bb2d00f1585b6308c8992e50ef33cfaafd"
+    },
+    {
+      "path": "pulse_01.png",
+      "bytes": 161,
+      "sha256": "c3c033f2fe976d733e8667105ed0ea4145b0548f79ee068df8ce7ef4efb31c70"
+    },
+    {
+      "path": "pulse_02.png",
+      "bytes": 164,
+      "sha256": "0c70fb2a7691a5d7add12654beb6b01c019b36c04bc271179e7c5e5d8953fb90"
+    },
+    {
+      "path": "pulse_03.png",
+      "bytes": 162,
+      "sha256": "9c16c3746590e284fb05f200d2c18c6e8e8a92618d60e63556d350b896df9610"
+    },
+    {
+      "path": "report.json",
+      "bytes": 359,
+      "sha256": "c3b4db2653d7cc5a692430b6f0714688bb0f20f4c040f222272a1daa4993eeb6"
+    }
+  ],
+  "verification": "Each file hash is checked after LoaF decode; the complete LoaF text is checked after visual shard decode."
+}

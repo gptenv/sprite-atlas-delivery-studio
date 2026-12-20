@@ -1,0 +1,25 @@
+{
+  "frames": 4,
+  "width": 64,
+  "height": 64,
+  "inputPixels": 4096,
+  "atlasPixels": 4096,
+  "animation": [
+    {
+      "name": "pulse_00",
+      "duration": 100
+    },
+    {
+      "name": "pulse_01",
+      "duration": 100
+    },
+    {
+      "name": "pulse_02",
+      "duration": 100
+    },
+    {
+      "name": "pulse_03",
+      "duration": 100
+    }
+  ]
+}
