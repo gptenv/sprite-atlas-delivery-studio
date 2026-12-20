@@ -6,7 +6,7 @@ Free browser builds support eight frames. The paid API supports up to 64 frames 
 
 Inputs are non-interlaced 8-bit RGB or RGBA PNGs up to 512 pixels per side. Options include transparent trimming, padding and edge extrusion. Packing uses a shelf layout without rotation, with a 2048-pixel maximum atlas side. Frame order follows input order.
 
-The examples directory includes synthetic frames, output files and a LoaF archive with a verified PNGSpeak carrier. Keep the carrier unchanged for exact recovery. This sample capsule was created with Media Lab. The hosted packer exports ZIP and JSON.
+The examples directory includes synthetic frames, output files and a LoaF archive with verified PNGSpeak and exact gptgif carriers. Keep the carrier unchanged for exact recovery. This sample capsule was created with Media Lab. The hosted packer exports ZIP and JSON.
 
 ## Development
 
